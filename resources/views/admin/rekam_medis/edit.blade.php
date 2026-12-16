@@ -38,7 +38,7 @@
                             <input type="file" name="gambar" class="form-control" accept=".jpg,.jpeg,.png,.webp">
                             @if($item->gambar)
                                 <div class="mt-2">
-                                    <img src="{{ asset('storage/' . $item->gambar) }}" alt="{{ $item->nama_pasien }}" class="thumb-img">
+                                    <img src="{{ asset($item->gambar) }}" alt="{{ $item->nama_pasien }}" class="thumb-img">
                                 </div>
                             @endif
                         </div>

@@ -9,7 +9,7 @@
             <div class="card-body p-4">
                 <h4 class="fw-bold mb-3">Detail Rekam Medis Pasien</h4>
                 @if($item->gambar)
-                    <img src="{{ asset('storage/' . $item->gambar) }}" alt="{{ $item->nama_pasien }}" class="img-thumbnail mb-3" style="max-height: 220px;">
+                    <img src="{{ asset($item->gambar) }}" alt="{{ $item->nama_pasien }}" class="img-thumbnail mb-3" style="max-height: 220px;">
                 @endif
                 <table class="table table-bordered mb-4">
                     <tr><th width="200">ID Pasien</th><td>{{ $item->id_pasien }}</td></tr>

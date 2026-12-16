@@ -37,7 +37,7 @@
                             <td><strong>{{ $row->id_pasien }}</strong></td>
                             <td>
                                 @if($row->gambar)
-                                    <img src="{{ asset('storage/' . $row->gambar) }}" alt="{{ $row->nama_pasien }}" class="thumb-img">
+                                    <img src="{{ asset($row->gambar) }}" alt="{{ $row->nama_pasien }}" class="thumb-img">
                                 @else
                                     <span class="badge text-bg-light border text-muted">Tidak ada</span>
                                 @endif
