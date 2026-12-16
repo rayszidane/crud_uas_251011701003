@@ -26,7 +26,7 @@
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 border-0 shadow-sm">
                 @if($item->gambar)
-                    <img src="{{ asset('storage/' . $item->gambar) }}" class="card-img-top" alt="{{ $item->nama_pasien }}" style="height: 180px; object-fit: cover;">
+                    <img src="{{ asset($item->gambar) }}" class="card-img-top" alt="{{ $item->nama_pasien }}" style="height: 180px; object-fit: cover;">
                 @else
                     <div class="bg-light d-flex align-items-center justify-content-center text-muted border-bottom" style="height: 180px;">
                         <span>ID Pasien: {{ $item->id_pasien }}</span>
